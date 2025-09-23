@@ -228,7 +228,7 @@ fn schedule_weekly_restart_if_needed(restarting_flag: Arc<AtomicBool>) {
                     if minutes_left <= 4 {
                         send_screen_say(&format!("Server Regularly Shutting down in {} minute{}!", minutes_left, if minutes_left==1{""} else{"s"}));
                     }
-                    sleep(Duration::from_secs(60));
+                    sleep(Duration::from_secs(30));
                 }
 
                 // 30 seconds before final stop
