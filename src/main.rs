@@ -211,6 +211,7 @@ fn schedule_weekly_restart_if_needed(restarting_flag: Arc<AtomicBool>) {
                 // Announcement schedule
                 let schedule: &[(i64, &str)] = &[
                     (60, "Server Regularly Shutting down in 60 minutes!"),
+                    (45, "Server Regularly Shutting down in 45 minutes!"),
                     (30, "Server Regularly Shutting down in 30 minutes!"),
                     (15, "Server Regularly Shutting down in 15 minutes!"),
                     (10, "Server Regularly Shutting down in 10 minutes!"),
